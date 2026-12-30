@@ -1,0 +1,597 @@
+{
+  "storySlug": "arlo-the-little-snowmobile-and-the-snowy-lantern-path",
+  "measurementMethod": "Individual visual inspection of each upscaled 1448x1086 image on a coordinate grid. Approximate, not segmentation.",
+  "safeZoneNotes": "Gemini v3 art, native 4:3, 1152x864, upscaled to 1448x1086 with Lanczos plus mild unsharp mask. Pages 1, 2, 4, 5, 7, 8, 12, 14 and 15 had Arlo's front ski tips between y=760 and y=790 (inside the 30px safety margin but above the y=790 panel), so they were reframed like earlier stories: shifted up 19-41px, trimming sky at the top and filling the bottom with mirrored foreground snow. All subjects now above y=760. Page 11 was replaced with redrawn Gemini v4 art (v4-page11b.png), upscaled the same way; Odette's front paw originally reached about y=777, so page 11 was shifted up 32px by the same method.",
+  "individuallyInspectedPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            300,
+            100,
+            870,
+            745
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 68.6,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=745. Reframed: shifted up 30px (top 30 rows of sky trimmed, bottom 30 rows filled with mirrored foreground snow)."
+    },
+    {
+      "number": 2,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            455,
+            128,
+            1030,
+            753
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 69.34,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=753. Reframed: shifted up 22px (top 22 rows of sky trimmed, bottom 22 rows filled with mirrored foreground snow)."
+    },
+    {
+      "number": 3,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            300,
+            150,
+            800,
+            720
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            880,
+            400,
+            1210,
+            720
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 66.3,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=720. Not reframed."
+    },
+    {
+      "number": 4,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            110,
+            92,
+            830,
+            747
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            930,
+            352,
+            1230,
+            712
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 68.78,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=747. Reframed: shifted up 38px (top 38 rows of sky trimmed, bottom 38 rows filled with mirrored foreground snow)."
+    },
+    {
+      "number": 5,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            290,
+            119,
+            820,
+            744
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            870,
+            329,
+            1160,
+            719
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 68.51,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=744. Reframed: shifted up 21px (top 21 rows of sky trimmed, bottom 21 rows filled with mirrored foreground snow)."
+    },
+    {
+      "number": 6,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            190,
+            140,
+            700,
+            735
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            770,
+            400,
+            1010,
+            720
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 67.68,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=735. Not reframed."
+    },
+    {
+      "number": 7,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            250,
+            120,
+            770,
+            740
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            840,
+            370,
+            1120,
+            705
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 68.14,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=740. Reframed: shifted up 30px (top 30 rows of sky trimmed, bottom 30 rows filled with mirrored foreground snow)."
+    },
+    {
+      "number": 8,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            280,
+            129,
+            760,
+            744
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            820,
+            379,
+            1080,
+            699
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 68.51,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=744. Reframed: shifted up 21px (top 21 rows of sky trimmed, bottom 21 rows filled with mirrored foreground snow)."
+    },
+    {
+      "number": 9,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            420,
+            150,
+            890,
+            735
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            890,
+            420,
+            1130,
+            725
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 67.68,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=735. Not reframed."
+    },
+    {
+      "number": 10,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            260,
+            150,
+            760,
+            745
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            800,
+            360,
+            1060,
+            725
+          ]
+        },
+        {
+          "label": "lantern glow",
+          "box": [
+            1160,
+            500,
+            1290,
+            700
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 68.6,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=745. Not reframed."
+    },
+    {
+      "number": 11,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            175,
+            208,
+            772,
+            719
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            832,
+            340,
+            1268,
+            745
+          ]
+        },
+        {
+          "label": "lantern",
+          "box": [
+            810,
+            226,
+            1002,
+            630
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 68.6,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Redrawn page 11 (Gemini v4, v4-page11b.png): Odette flicks her tail, knocking snow off the lantern. Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=745. Reframed: shifted up 32px (top 32 rows of sky trimmed, bottom 32 rows filled with mirrored foreground snow)."
+    },
+    {
+      "number": 12,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            390,
+            131,
+            850,
+            743
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            880,
+            401,
+            1130,
+            701
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 68.42,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=743. Reframed: shifted up 19px (top 19 rows of sky trimmed, bottom 19 rows filled with mirrored foreground snow)."
+    },
+    {
+      "number": 13,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            180,
+            170,
+            670,
+            758
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            700,
+            440,
+            900,
+            700
+          ]
+        },
+        {
+          "label": "Grandma",
+          "box": [
+            880,
+            330,
+            1240,
+            690
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 69.8,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=758. Not reframed."
+    },
+    {
+      "number": 14,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            150,
+            137,
+            650,
+            745
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            760,
+            527,
+            1000,
+            712
+          ]
+        },
+        {
+          "label": "Grandma",
+          "box": [
+            930,
+            327,
+            1230,
+            717
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 68.6,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=745. Reframed: shifted up 33px (top 33 rows of sky trimmed, bottom 33 rows filled with mirrored foreground snow)."
+    },
+    {
+      "number": 15,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            210,
+            149,
+            710,
+            747
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            740,
+            519,
+            1180,
+            724
+          ]
+        }
+      ],
+      "panelTopPercent": 72.74,
+      "characterBottomPercent": 68.78,
+      "panelOverlap": false,
+      "safeZoneCompliance": true,
+      "composition": "preview; composed page inspected",
+      "finalChecks": {
+        "subjectPlacement": "passed",
+        "safeZoneCompliance": "passed",
+        "panelIntegration": "passed",
+        "consistentPanelSize": "passed",
+        "consistentBadgePlacement": "passed",
+        "noBlockedStoryAction": "passed"
+      },
+      "notes": "Approximate bounds from visual inspection on a coordinate grid, 1448x1086 coordinates; lowest subject y=747. Reframed: shifted up 41px (top 41 rows of sky trimmed, bottom 41 rows filled with mirrored foreground snow)."
+    }
+  ]
+}

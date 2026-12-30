@@ -3945,6 +3945,63 @@ narration: [
     "That night, Gavin snuggled up close to Daniel by the old tree. Goodnight, whispered Fairy Marigold. And every day after that, the two friends played happily ever after."
   ]
 },
+{
+  "id": "arlo-the-little-snowmobile-and-the-snowy-lantern-path",
+  "title": "Arlo the Little Snowmobile and the Snowy Lantern Path",
+  "category": "Snow Vehicles",
+  "description": "Arlo the little snowmobile and his friend Odette, a little arctic fox, follow the snowy lantern path to Grandma's starlight supper, finding each little lantern hidden under the fresh snow. Goodnight, snowy lantern path.",
+  "keywords": [
+    "arlo",
+    "snowmobile",
+    "little snowmobile",
+    "odette",
+    "arctic fox",
+    "grandma",
+    "snow",
+    "lantern",
+    "lantern path",
+    "snowy lantern path",
+    "starlight supper",
+    "cocoa",
+    "snow vehicles",
+    "goodnight"
+  ],
+  "cover": "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/cover.webp",
+  "pages": [
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-01.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-02.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-03.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-04.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-05.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-06.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-07.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-08.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-09.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-10.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-11.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-12.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-13.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-14.webp",
+    "assets/books/arlo-the-little-snowmobile-and-the-snowy-lantern-path/page-15.webp"
+  ],
+  "narration": [
+    "As the sun set behind the snowy hills, Arlo the little snowmobile rested beside his cozy log cabin.",
+    "Arlo loved the quiet winter evenings, when soft snowflakes drifted down and the pine trees turned silver.",
+    "His friend Odette, a little white arctic fox, came trotting through the snow with a happy smile.",
+    "“Tonight is Grandma’s starlight supper,” said Odette. “Will you ride with me along the lantern path?”",
+    "“I would love to,” said Arlo, and he switched on his warm golden headlight.",
+    "But fresh snow had fallen all afternoon, and the little lantern posts were hidden under soft white caps.",
+    "“Oh,” said Odette, looking down the snowy trail. “How will we find the way to Grandma’s den?”",
+    "“We can look together,” said Arlo. “Let’s go slowly and watch for little golden glows.”",
+    "Swish, swish went Arlo’s track through the snow, and Odette padded softly beside him.",
+    "There! A warm golden glow peeked out from under a snowy cap beside the trail.",
+    "Odette gently brushed away the snow with her fluffy tail, and the little lantern twinkled hello.",
+    "One by one, they found each lantern glowing under the snow, and the path shone gold all the way.",
+    "At last, Grandma’s den appeared beneath the hill, with warm light spilling from her round little door.",
+    "Grandma hugged Odette, thanked Arlo, and shared warm cocoa while the first stars twinkled overhead.",
+    "Then Arlo parked beside the den, Odette curled up in the snow, and everyone whispered, “Goodnight, snowy lantern path.”"
+  ]
+}
 ];
 
 stories.forEach(story=>{ if(!Array.isArray(story.narration)) story.narration=[]; });

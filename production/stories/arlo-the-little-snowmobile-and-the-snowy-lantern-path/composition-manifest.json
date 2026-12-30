@@ -1,0 +1,925 @@
+{
+  "storySlug": "arlo-the-little-snowmobile-and-the-snowy-lantern-path",
+  "pages": [
+    {
+      "file": "cover.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/cover.png",
+      "text": null,
+      "pageBadge": null,
+      "panel": false,
+      "layout": "full_page_cover",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": null,
+      "overlap": false,
+      "textFits": true
+    },
+    {
+      "file": "page-01.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-01.png",
+      "text": "As the sun set behind the snowy hills, Arlo the little snowmobile rested beside his cozy log cabin.",
+      "pageBadge": 1,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            300,
+            100,
+            870,
+            745
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-02.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-02.png",
+      "text": "Arlo loved the quiet winter evenings, when soft snowflakes drifted down and the pine trees turned silver.",
+      "pageBadge": 2,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            455,
+            128,
+            1030,
+            753
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-03.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-03.png",
+      "text": "His friend Odette, a little white arctic fox, came trotting through the snow with a happy smile.",
+      "pageBadge": 3,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            300,
+            150,
+            800,
+            720
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            880,
+            400,
+            1210,
+            720
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-04.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-04.png",
+      "text": "“Tonight is Grandma’s starlight supper,” said Odette. “Will you ride with me along the lantern path?”",
+      "pageBadge": 4,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            110,
+            92,
+            830,
+            747
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            930,
+            352,
+            1230,
+            712
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-05.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-05.png",
+      "text": "“I would love to,” said Arlo, and he switched on his warm golden headlight.",
+      "pageBadge": 5,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            290,
+            119,
+            820,
+            744
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            870,
+            329,
+            1160,
+            719
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-06.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-06.png",
+      "text": "But fresh snow had fallen all afternoon, and the little lantern posts were hidden under soft white caps.",
+      "pageBadge": 6,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            190,
+            140,
+            700,
+            735
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            770,
+            400,
+            1010,
+            720
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-07.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-07.png",
+      "text": "“Oh,” said Odette, looking down the snowy trail. “How will we find the way to Grandma’s den?”",
+      "pageBadge": 7,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            250,
+            120,
+            770,
+            740
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            840,
+            370,
+            1120,
+            705
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-08.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-08.png",
+      "text": "“We can look together,” said Arlo. “Let’s go slowly and watch for little golden glows.”",
+      "pageBadge": 8,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            280,
+            129,
+            760,
+            744
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            820,
+            379,
+            1080,
+            699
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-09.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-09.png",
+      "text": "Swish, swish went Arlo’s track through the snow, and Odette padded softly beside him.",
+      "pageBadge": 9,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            420,
+            150,
+            890,
+            735
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            890,
+            420,
+            1130,
+            725
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-10.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-10.png",
+      "text": "There! A warm golden glow peeked out from under a snowy cap beside the trail.",
+      "pageBadge": 10,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            260,
+            150,
+            760,
+            745
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            800,
+            360,
+            1060,
+            725
+          ]
+        },
+        {
+          "label": "lantern glow",
+          "box": [
+            1160,
+            500,
+            1290,
+            700
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-11.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-11.png",
+      "text": "Odette gently brushed away the snow with her fluffy tail, and the little lantern twinkled hello.",
+      "pageBadge": 11,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            175,
+            208,
+            772,
+            719
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            832,
+            340,
+            1268,
+            745
+          ]
+        },
+        {
+          "label": "lantern",
+          "box": [
+            810,
+            226,
+            1002,
+            630
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-12.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-12.png",
+      "text": "One by one, they found each lantern glowing under the snow, and the path shone gold all the way.",
+      "pageBadge": 12,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            390,
+            131,
+            850,
+            743
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            880,
+            401,
+            1130,
+            701
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-13.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-13.png",
+      "text": "At last, Grandma’s den appeared beneath the hill, with warm light spilling from her round little door.",
+      "pageBadge": 13,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            180,
+            170,
+            670,
+            758
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            700,
+            440,
+            900,
+            700
+          ]
+        },
+        {
+          "label": "Grandma",
+          "box": [
+            880,
+            330,
+            1240,
+            690
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-14.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-14.png",
+      "text": "Grandma hugged Odette, thanked Arlo, and shared warm cocoa while the first stars twinkled overhead.",
+      "pageBadge": 14,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            150,
+            137,
+            650,
+            745
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            760,
+            527,
+            1000,
+            712
+          ]
+        },
+        {
+          "label": "Grandma",
+          "box": [
+            930,
+            327,
+            1230,
+            717
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 48
+    },
+    {
+      "file": "page-15.webp",
+      "sourceIllustration": "production/stories/arlo-the-little-snowmobile-and-the-snowy-lantern-path/staging/arlo-the-little-snowmobile-and-the-snowy-lantern-path/illustrations/page-15.png",
+      "text": "Then Arlo parked beside the den, Odette curled up in the snow, and everyone whispered, “Goodnight, snowy lantern path.”",
+      "pageBadge": 15,
+      "panel": true,
+      "layout": "integrated_full_bleed",
+      "illustrationBox": [
+        0,
+        0,
+        1448,
+        1086
+      ],
+      "textAreaBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "panelBox": [
+        62,
+        790,
+        1386,
+        1034
+      ],
+      "badgeBox": [
+        1278,
+        928,
+        1374,
+        1024
+      ],
+      "safeZoneTop": 760,
+      "requiredSubjectBoxes": [
+        {
+          "label": "Arlo",
+          "box": [
+            210,
+            149,
+            710,
+            747
+          ]
+        },
+        {
+          "label": "Odette",
+          "box": [
+            740,
+            519,
+            1180,
+            724
+          ]
+        }
+      ],
+      "requiredArtworkOverlap": false,
+      "fullBleed": true,
+      "letterboxed": false,
+      "outerFrame": false,
+      "textFits": true,
+      "fontSize": 44
+    }
+  ]
+}

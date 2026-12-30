@@ -1,0 +1,207 @@
+{
+  "title": "Arlo the Little Snowmobile and the Snowy Lantern Path",
+  "slug": "arlo-the-little-snowmobile-and-the-snowy-lantern-path",
+  "category": "Snow Vehicles",
+  "description": "Arlo the little snowmobile and his friend Odette, a little arctic fox, follow the snowy lantern path to Grandma's starlight supper, finding each little lantern hidden under the fresh snow. Goodnight, snowy lantern path.",
+  "characterBible": {
+    "Arlo": {
+      "role": "Main character, a little cherry-red snowmobile",
+      "color": "Arlo: a small, friendly, toy-like cartoon snowmobile. Cherry-red glossy rounded body with one cream stripe along each side and a cream padded seat. A clear curved windshield at the front of the seat. His face is on that windshield: exactly two big round warm amber-brown eyes with white glints and soft dark eyebrows, and a gentle smiling mouth on the red nose panel just below the windshield. Two short sky-blue front skis on slim red struts, and one wide charcoal-gray rear track with visible tread under the body. No road wheels. One round warm-white headlight centered on the nose. A small rounded red snow shield over the front of the track. No arms, hands, legs, logos, badges, numbers, decals, or lettering.",
+      "bodyShape": "Arlo: a small, friendly, toy-like cartoon snowmobile. Cherry-red glossy rounded body with one cream stripe along each side and a cream padded seat. A clear curved windshield at the front of the seat. His face is on that windshield: exactly two big round warm amber-brown eyes with white glints and soft dark eyebrows, and a gentle smiling mouth on the red nose panel just below the windshield. Two short sky-blue front skis on slim red struts, and one wide charcoal-gray rear track with visible tread under the body. No road wheels. One round warm-white headlight centered on the nose. A small rounded red snow shield over the front of the track. No arms, hands, legs, logos, badges, numbers, decals, or lettering.",
+      "face": "Arlo: a small, friendly, toy-like cartoon snowmobile. Cherry-red glossy rounded body with one cream stripe along each side and a cream padded seat. A clear curved windshield at the front of the seat. His face is on that windshield: exactly two big round warm amber-brown eyes with white glints and soft dark eyebrows, and a gentle smiling mouth on the red nose panel just below the windshield. Two short sky-blue front skis on slim red struts, and one wide charcoal-gray rear track with visible tread under the body. No road wheels. One round warm-white headlight centered on the nose. A small rounded red snow shield over the front of the track. No arms, hands, legs, logos, badges, numbers, decals, or lettering.",
+      "accessories": "Only the fixed accessories described above; no text or logos."
+    },
+    "Odette": {
+      "role": "Arlo's friend, a little white arctic fox",
+      "color": "Odette: a small young arctic fox, about half as tall as Arlo. Fluffy snow-white fur with a pale cream muzzle, chest, and belly. Small rounded ears with soft pink insides. A short fluffy tail with a pale silver-gray tip. Small charcoal nose and big round dark-brown eyes with white glints. One soft teal knitted scarf wrapped once around her neck with two short ends. Walks on four small paws.",
+      "bodyShape": "Odette: a small young arctic fox, about half as tall as Arlo. Fluffy snow-white fur with a pale cream muzzle, chest, and belly. Small rounded ears with soft pink insides. A short fluffy tail with a pale silver-gray tip. Small charcoal nose and big round dark-brown eyes with white glints. One soft teal knitted scarf wrapped once around her neck with two short ends. Walks on four small paws.",
+      "face": "Odette: a small young arctic fox, about half as tall as Arlo. Fluffy snow-white fur with a pale cream muzzle, chest, and belly. Small rounded ears with soft pink insides. A short fluffy tail with a pale silver-gray tip. Small charcoal nose and big round dark-brown eyes with white glints. One soft teal knitted scarf wrapped once around her neck with two short ends. Walks on four small paws.",
+      "accessories": "Teal knitted scarf only; no text or logos."
+    },
+    "Grandma": {
+      "role": "Odette's grandmother, an older arctic fox (pages 13-15)",
+      "color": "Grandma: Odette's grandmother, an older arctic fox, a little bigger than Odette, soft silver-white fur, kind dark-brown eyes, a small round pair of gold spectacles, and a lavender knitted shawl. Appears on pages 13-15 only.",
+      "bodyShape": "Grandma: Odette's grandmother, an older arctic fox, a little bigger than Odette, soft silver-white fur, kind dark-brown eyes, a small round pair of gold spectacles, and a lavender knitted shawl. Appears on pages 13-15 only.",
+      "face": "Grandma: Odette's grandmother, an older arctic fox, a little bigger than Odette, soft silver-white fur, kind dark-brown eyes, a small round pair of gold spectacles, and a lavender knitted shawl. Appears on pages 13-15 only.",
+      "accessories": "Gold spectacles and lavender shawl only; no text or logos."
+    }
+  },
+  "settingBible": {
+    "location": "A quiet snowy pine forest at the edge of snowy hills: Arlo's small log cabin with warm windows, a winding trail lined with short wooden posts topped by little round glass lanterns, and Grandma's den tucked under a snowy hill with a round wooden door. Light moves from a peach-and-lavender sunset (pages 1-3) to blue twilight and then a starry moonlit night.",
+    "visualStyle": "1448x1086 pixels, true 4:3 landscape, bold bright glossy 3D children's illustration for ages 3-5 (Gemini v3 art, bold style matched to Sunny the 6x6 Pick-Up Truck). One continuous full-bleed scene only; no collage, grid, contact sheet or multiple panels; no text on story pages."
+  },
+  "continuityRules": [
+    "Arlo: a small, friendly, toy-like cartoon snowmobile. Cherry-red glossy rounded body with one cream stripe along each side and a cream padded seat. A clear curved windshield at the front of the seat. His face is on that windshield: exactly two big round warm amber-brown eyes with white glints and soft dark eyebrows, and a gentle smiling mouth on the red nose panel just below the windshield. Two short sky-blue front skis on slim red struts, and one wide charcoal-gray rear track with visible tread under the body. No road wheels. One round warm-white headlight centered on the nose. A small rounded red snow shield over the front of the track. No arms, hands, legs, logos, badges, numbers, decals, or lettering.",
+    "Odette: a small young arctic fox, about half as tall as Arlo. Fluffy snow-white fur with a pale cream muzzle, chest, and belly. Small rounded ears with soft pink insides. A short fluffy tail with a pale silver-gray tip. Small charcoal nose and big round dark-brown eyes with white glints. One soft teal knitted scarf wrapped once around her neck with two short ends. Walks on four small paws.",
+    "Grandma: Odette's grandmother, an older arctic fox, a little bigger than Odette, soft silver-white fur, kind dark-brown eyes, a small round pair of gold spectacles, and a lavender knitted shawl. Appears on pages 13-15 only.",
+    "Odette appears from page 3; Grandma appears on pages 13-15 only.",
+    "No text, logos, or watermarks on story pages; the cover has the title painted in."
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "text": "As the sun set behind the snowy hills, Arlo the little snowmobile rested beside his cozy log cabin.",
+      "illustrationScene": "Arlo rests beside his cozy log cabin as the sun sets behind the snowy hills.",
+      "requiredCharacters": [
+        "Arlo"
+      ],
+      "timeOfDay": "sunset",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 2,
+      "text": "Arlo loved the quiet winter evenings, when soft snowflakes drifted down and the pine trees turned silver.",
+      "illustrationScene": "Arlo enjoys the quiet winter evening as soft snowflakes drift down and the pine trees turn silver.",
+      "requiredCharacters": [
+        "Arlo"
+      ],
+      "timeOfDay": "sunset",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 3,
+      "text": "His friend Odette, a little white arctic fox, came trotting through the snow with a happy smile.",
+      "illustrationScene": "Odette, a little white arctic fox, trots through the snow to Arlo with a happy smile.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "sunset",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 4,
+      "text": "“Tonight is Grandma’s starlight supper,” said Odette. “Will you ride with me along the lantern path?”",
+      "illustrationScene": "Odette invites Arlo to ride with her along the lantern path to Grandma's starlight supper.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "sunset",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 5,
+      "text": "“I would love to,” said Arlo, and he switched on his warm golden headlight.",
+      "illustrationScene": "Arlo agrees and switches on his warm golden headlight.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "sunset",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 6,
+      "text": "But fresh snow had fallen all afternoon, and the little lantern posts were hidden under soft white caps.",
+      "illustrationScene": "Fresh snow has fallen and the little lantern posts are hidden under soft white caps.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "early evening",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 7,
+      "text": "“Oh,” said Odette, looking down the snowy trail. “How will we find the way to Grandma’s den?”",
+      "illustrationScene": "Odette looks down the snowy trail, wondering how they will find the way to Grandma's den.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "early evening",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 8,
+      "text": "“We can look together,” said Arlo. “Let’s go slowly and watch for little golden glows.”",
+      "illustrationScene": "Arlo suggests they look together, go slowly and watch for little golden glows.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "early evening",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 9,
+      "text": "Swish, swish went Arlo’s track through the snow, and Odette padded softly beside him.",
+      "illustrationScene": "Arlo's track swishes through the snow while Odette pads softly beside him.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "evening",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 10,
+      "text": "There! A warm golden glow peeked out from under a snowy cap beside the trail.",
+      "illustrationScene": "A warm golden glow peeks out from under a snowy cap beside the trail.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "evening",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 11,
+      "text": "Odette gently brushed away the snow with her fluffy tail, and the little lantern twinkled hello.",
+      "illustrationScene": "Odette gently brushes the snow off a little lantern with her fluffy tail and it twinkles.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "evening",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 12,
+      "text": "One by one, they found each lantern glowing under the snow, and the path shone gold all the way.",
+      "illustrationScene": "One by one the lanterns glow under the snow and the path shines gold.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "evening",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 13,
+      "text": "At last, Grandma’s den appeared beneath the hill, with warm light spilling from her round little door.",
+      "illustrationScene": "Grandma's den appears beneath the hill, warm light spilling from her round little door; Grandma greets them.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette",
+        "Grandma"
+      ],
+      "timeOfDay": "night",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 14,
+      "text": "Grandma hugged Odette, thanked Arlo, and shared warm cocoa while the first stars twinkled overhead.",
+      "illustrationScene": "Grandma hugs Odette, thanks Arlo, and shares warm cocoa while the first stars twinkle.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette",
+        "Grandma"
+      ],
+      "timeOfDay": "night",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    },
+    {
+      "number": 15,
+      "text": "Then Arlo parked beside the den, Odette curled up in the snow, and everyone whispered, “Goodnight, snowy lantern path.”",
+      "illustrationScene": "Arlo parks beside the den and Odette curls up in the snow as everyone whispers goodnight.",
+      "requiredCharacters": [
+        "Arlo",
+        "Odette"
+      ],
+      "timeOfDay": "night",
+      "continuityNotes": "All characters retain the exact characterBible design. Keep every character, face, important feature, required object and all action entirely above y=760. The bottom area (y >= 790) is covered by the cream narration panel. Do not draw the panel."
+    }
+  ]
+}
